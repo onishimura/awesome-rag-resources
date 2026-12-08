@@ -49,7 +49,7 @@ Vector databases and stores for RAG applications:
 - [Qdrant](https://qdrant.tech/) - Vector database with extended filtering and performance focus
 - [PostgreSQL (pgvector)](https://github.com/pgvector/pgvector) - Vector similarity search for PostgreSQL
 - [Weaviate](https://weaviate.io/) - Open-source vector database
-- [Chroma](https://github.com/chroma-core/chroma) - Embedded vector store for RAG applications; Chroma Cloud stops taking writes on December 7, 2026 and stops serving reads on December 22, 2026, while open-source Chroma stays Apache-2.0
+- [Chroma](https://github.com/chroma-core/chroma) - Embedded vector store for RAG applications; Chroma Cloud went read-only on December 7, 2026 and stops serving reads on December 22, 2026, while open-source Chroma stays Apache-2.0
 - [Faiss](https://github.com/facebookresearch/faiss) - Efficient similarity search by Meta
 - [Milvus](https://milvus.io/) - Open-source vector database for AI applications
 - [Pinecone](https://www.pinecone.io/) - Managed vector database service
@@ -77,6 +77,7 @@ Tools and resources for embedding generation and retrieval:
 - [Sentence Transformers](https://github.com/huggingface/sentence-transformers) - Library for training and using dense, sparse and reranker embedding models
 - [rerankers](https://github.com/AnswerDotAI/rerankers) - Unified API over cross-encoder, ColBERT, LLM and API rerankers
 - [bm25s](https://github.com/xhluca/bm25s) - Fast pure-Python BM25 for the lexical half of hybrid search
+- [FlashRetrieve](https://github.com/seanmacavaney/flash-retr) - MIT-licensed exact top-k sparse retrieval on GPUs (BM25, SPLADE) with block-max pruning and PyTerrier integration, about 39 μs per BM25 query on MS MARCO on one consumer GPU and able to search indexes larger than GPU memory (`pip install flash-retr`, arXiv:2612.04332)
 - [Chonkie](https://github.com/feyninc/chonkie) - Lightweight chunking library with token, semantic, late and code chunkers
 - [Evaluating Chunking Strategies](https://www.trychroma.com/research/evaluating-chunking) - Chroma's research comparing chunking strategies on retrieval quality
 - [Nemotron 3.5 Embed & Rerank](https://huggingface.co/nvidia/Nemotron-3.5-Embed-8B-BF16) - NVIDIA's open multimodal (text + document image) embedding models (8B, 1B) and rerankers (8B, 1B) for visual-document and agentic retrieval (OpenMDW license, arXiv:2612.02850)
@@ -103,6 +104,7 @@ Tools and resources for embedding generation and retrieval:
 - [Mistral Multimodal Embed (Clipstral)](https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B) - Mistral's Apache-2.0 1.24B dual encoder that maps native-resolution images, short video clips and multilingual text of any length into one 1,024-dim space for text-to-image and text-to-video retrieval; built for natural images and video, with documents and OCR-heavy pages out of scope (arXiv:2611.40240)
 - [Yuanbao-Reranker](https://github.com/Yuanbao-Search/Yuanbao-Reranker) - Tencent's Apache-2.0 Qwen3-based pointwise text rerankers (0.6B, 4B, 8B, up to 8,192-token inputs) for Chinese, multilingual, English, long-document and code retrieval, plus pruned v1.5 checkpoints (0.4B, 2.4B) with about 31–41% fewer parameters (arXiv:2612.01429)
 - [OpenEmbed](https://github.com/UCSC-VLAA/OpenEmbed) - UC Santa Cruz's fully open multimodal embedding models (0.8B, 2B, 4B, 9B on Qwen3.5) that put text, images, document pages and image-text pairs in one space, released with the 51M-pair training data, cached teacher embeddings and per-model recipes (Apache-2.0 code, CC BY-NC 4.0 weights, arXiv:2612.02432)
+- [LEAN](https://github.com/dltmddbs100/LEAN) - MIT-licensed extractive context compressor for RAG (ModernBERT base and large checkpoints) that makes a keep/drop call for every retrieved sentence in one encoder pass, trained with RL on a frozen reader's answers to balance answer quality, compression rate and latency (AAAI 2027, arXiv:2612.03679)
 
 ## Document Processing
 
