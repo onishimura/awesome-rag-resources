@@ -153,6 +153,7 @@ Knowledge-graph and structure-aware retrieval approaches:
 - [GraphRAG-Bench](https://github.com/GraphRAG-Bench/GraphRAG-Benchmark) - Benchmark and analysis of when graph structure actually helps RAG (ICLR'26)
 - [Relate](https://github.com/relatedb/relate) - Neo4j's Apache-2.0 embedded, in-process graph database in Rust (openCypher, in-memory or WAL-backed on disk) where one Cypher query can combine vector similarity search with graph traversal, with an MCP server and CLI for agents
 - [GraphRAG Toolkit](https://github.com/awslabs/graphrag-toolkit) - Apache-2.0 Python toolkit from AWS Labs that builds a hierarchical lexical graph (source, chunk, topic, statement, fact, entity) for traversal-based retrieval, plus BYOKG-RAG for existing knowledge graphs; runs on Neo4j or FalkorDB with pgvector or OpenSearch
+- [PocketGraph](https://github.com/senemashak/pocketgraph) - Stanford, Amazon, and Tel Aviv University's just-in-time GraphRAG (arXiv:2612.31845) that builds a lean knowledge graph on the fly from the query stream instead of upfront, storing at least 71% fewer relations than standard graph construction and cutting total tokens by up to 23% versus standard RAG
 
 ## Evaluation & Benchmarks
 
@@ -167,6 +168,7 @@ Tools and benchmarks for measuring retrieval and RAG quality:
 - [CoRA-Bench](https://github.com/ZettaQuant/cora-bench) - Apache-2.0 benchmark (Stanford, Georgia Tech, ZettaQuant; NeurIPS 2026 Long-Context FM workshop, arXiv:2611.10238) of how well context selectors (truncation, BM25, dense, dense + rerank, LLMLingua-2, Provence) preserve evidence under shared 32K–128K token budgets on BABILong, LOONG, NoLiMa and LongMemEval; rankings flip between evidence recall and answer accuracy
 - [ParseBench](https://github.com/run-llama/ParseBench) - Apache-2.0 document-parsing benchmark for agent pipelines (arXiv:2604.08538) scoring tables, charts, faithfulness, formatting, visual grounding and forms with rule-based tests; ParseBench 2 adds severity-aware scoring over 4,317 pages
 - [AutoRAGBench](https://github.com/ZhanGHanG9991/AutoRAGBench) - Benchmark of LLM agents building RAG systems from scratch across nine tasks (arXiv:2611.25582)
+- [Are We Done with Multi-Hop RAG?](https://arxiv.org/abs/2612.35738) - Microsoft audit (ECIR 2027) of the five QA benchmarks used to evaluate HippoRAG 2 and later multi-hop RAG systems: with the reader fixed and only the evidence varied, the strongest pipeline beats dense retrieval by at most 3.5 F1 on three of them, HippoRAG 2 is indistinguishable from its own dense retriever, and real headroom remains only on serial chains with unnamed hops
 
 ## Guides & Research
 
